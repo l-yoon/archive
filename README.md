@@ -35,6 +35,7 @@ graph TD
 - [07. 레퍼런스 체크(평판조회) 준비 노하우](docs/07_reference_check_guide.md) - 레퍼리 섭외 및 사전 브리핑 4단계 프로세스
 - [08. 완벽하게 마무리하는 퇴사 및 인수인계 가이드](docs/08_resignation_handover_guide.md) - 상사 1:1 보고 순서, 카운터 오퍼 거절 원칙, 인수인계서 작성법
 - [09. 커리어 위기 상황별 실전 처방전 (QnA)](docs/09_case_qa_troubleshooting.md) - 안정적인 회사 이직 고민, 상사 가스라이팅, 공백기 극복 등
+- [10. 중고신입 이력서·경력기술서·자소서 실전 가이드 (잡플래닛)](docs/10_jobplanet_junior_experienced_resume_guide.md) - 1년 미만 경력 기재 기준, 신입/중고신입/경력 차이, 직무별 예시 및 직무 전환 작성법
 
 ### 2. 실전 템플릿 (`templates/`)
 - [01. 실전 경력기술서 작성 템플릿](templates/01_career_description_template.md) - 기간, 성과, 역할(전략), 기술의 4대 가이드가 반영된 표준 템플릿
