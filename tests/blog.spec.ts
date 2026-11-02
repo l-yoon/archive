@@ -34,6 +34,9 @@ test.describe("Quartz Tech Notes Blog E2E Tests", () => {
     await expect(content).toContainText("Cursor");
     await expect(content).toContainText("OpenRouter");
     await expect(content).toContainText("Langfuse");
+
+    // Verify Graph View is rendered in right sidebar
+    await expect(page.locator(".right.sidebar .graph")).toBeVisible();
   });
 
   test("4. Navigates to References and verifies structure", async ({ page }) => {
