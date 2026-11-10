@@ -138,6 +138,7 @@ test.describe("Quartz Tech Notes Blog E2E Tests", () => {
       { path: "tools/egm", title: /EGM/ },
       { path: "references/test-pyramid-strategy", title: /테스트 피라미드는 왜 여전히 유효한가/ },
       { path: "references/state-diagram", title: /상태 다이어그램/ },
+      { path: "references/ai-design-systems", title: /AI 시대의 React 디자인 시스템 6선/ },
     ];
 
     for (const item of pages) {
@@ -147,6 +148,20 @@ test.describe("Quartz Tech Notes Blog E2E Tests", () => {
       await expect(page.locator("article")).toBeVisible();
       // Ensure no raw mermaid errors or syntax crash
       await expect(page.locator(".mermaid[data-processed='false']")).toHaveCount(0);
+    }
+
+    // Verify embedded design system screenshots load cleanly on ai-design-systems
+    await page.goto("references/ai-design-systems");
+    const imgs = page.locator("article img");
+    await expect(imgs).toHaveCount(6);
+    for (let i = 0; i < 6; i++) {
+      const img = imgs.nth(i);
+      await img.scrollIntoViewIfNeeded();
+      await expect(img).toBeVisible();
+      const loaded = await img.evaluate(
+        (el: HTMLImageElement) => el.complete && el.naturalWidth > 0
+      );
+      expect(loaded, `Image #${i} failed to load`).toBe(true);
     }
   });
 
