@@ -139,6 +139,7 @@ test.describe("Quartz Tech Notes Blog E2E Tests", () => {
       { path: "references/test-pyramid-strategy", title: /테스트 피라미드는 왜 여전히 유효한가/ },
       { path: "references/state-diagram", title: /상태 다이어그램/ },
       { path: "references/ai-design-systems", title: /AI 시대의 React 디자인 시스템 6선/ },
+      { path: "references/free-ui-screenshot-libraries", title: /무료 UI\/UX 스크린샷/ },
     ];
 
     for (const item of pages) {
