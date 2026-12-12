@@ -12,7 +12,7 @@ tags:
 
 ---
 
-## ⚡ 실무 도구 퀵 매트릭스
+## 실무 도구 퀵 매트릭스
 
 | 도구 | 성격 | 핵심 한 줄 | 비고 |
 | :--- | :--- | :--- | :--- |
@@ -31,7 +31,7 @@ tags:
 
 ---
 
-## 📌 주요 도구 분석 노트
+## 주요 도구 분석 노트
 * 📖 **[[tools/egm|EGM (Elephant-Goldfish Model)]]**: 코딩 에이전트의 구멍과 누더기 코드를 막는 스펙 주도 아키텍처 ([egm.dev](https://egm.dev/))
 * 📖 **[[tools/scrapling|Scrapling]]**: 사이트 구조가 바뀌어도 깨지지 않는 적응형 웹 스크래퍼 & AI 에이전트 MCP
 * 📖 **[[tools/claude-duet|Claude Duet]]**: 묻기 전에 먼저 일하는 능동형(Proactive) AI 에이전트 & 제품 UX 시사점

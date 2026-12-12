@@ -11,7 +11,7 @@ LLM 모델 원리, 에이전트 시스템, 프롬프트 엔지니어링, RAG 파
 
 ---
 
-## 📑 핵심 주제
+## 핵심 주제
 
 * **에이전트 아키텍처**: Tool Calling, MCP(Model Context Protocol), ReAct 루프 및 자율 에러 복구
 * **프롬프트 엔지니어링**: Few-shot, JSON Schema 구조화 출력, 시스템 프롬프트 설계

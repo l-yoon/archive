@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: "Chanmin's Tech Archive"
+  pageTitle: "Chanmin Yoon"
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -113,7 +113,7 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: default
+      theme: things
       mode: both
   - source: "@quartz-community/remove-draft"
     enabled: true

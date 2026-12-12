@@ -1,5 +1,14 @@
 @use "./variables.scss" as *;
 
+// Pretendard, self-hosted from quartz/static/fonts (variable weight 45-920)
+@font-face {
+  font-family: "Pretendard Variable";
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+  src: url("/static/fonts/PretendardVariable.woff2") format("woff2-variations");
+}
+
 // ==========================================
 // Modern & Clean Tag Styling (Design Polish)
 // ==========================================
@@ -164,4 +173,90 @@ html[saved-theme="light"] {
     vertical-align: baseline;
     opacity: 0.85;
   }
+}
+
+// ==========================================
+// Typography: Pretendard for Korean, tighter editorial rhythm
+// ==========================================
+
+:root {
+  --headerFont: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --bodyFont: var(--headerFont);
+}
+
+body,
+article,
+p,
+li,
+td,
+th,
+input,
+button {
+  font-family: var(--bodyFont) !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--headerFont) !important;
+  letter-spacing: -0.022em;
+  font-weight: 650;
+}
+
+h1 {
+  letter-spacing: -0.03em;
+}
+
+article p,
+article li {
+  word-break: keep-all; // Korean line breaks at word boundaries
+  line-height: 1.72;
+}
+
+// Quiet the chrome: lighter page header, calmer links
+.page-header .page-title,
+h1.article-title {
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+article a.internal {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+// Index lists read as a clean ledger, not a bulleted wall
+article ul > li > a.internal {
+  font-weight: 550;
+}
+
+// Korean headings break at word boundaries, never mid-word
+h1,
+h2,
+h3,
+h4 {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+// Links: inherit the body face, no coloured chip behind every wiki link
+a,
+a.internal,
+a.external {
+  font-family: var(--bodyFont) !important;
+  background-color: transparent !important;
+  color: var(--secondary) !important;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+a.internal:hover,
+a.external:hover {
+  background-color: var(--highlight) !important;
+  color: var(--secondary) !important;
 }
