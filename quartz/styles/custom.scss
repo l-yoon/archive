@@ -242,3 +242,21 @@ h4 {
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
+
+// Links: inherit the body face, no coloured chip behind every wiki link
+a,
+a.internal,
+a.external {
+  font-family: var(--bodyFont) !important;
+  background-color: transparent !important;
+  color: var(--secondary) !important;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+a.internal:hover,
+a.external:hover {
+  background-color: var(--highlight) !important;
+  color: var(--secondary) !important;
+}
